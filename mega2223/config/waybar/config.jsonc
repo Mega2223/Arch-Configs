@@ -113,7 +113,7 @@
     "custom/work_clock":{
         "format": "{} ",
         //"exec-if": "expr $(date +%u) '<' 5 \\& $(date +%H) '<' 19 >> /dev/null", // dias da semana
-        "exec": "work_clock 12:00 18:30 --once --end_empty --empty-before"//,
+        "exec": "work_clock 12:00 18:30 --end_empty"//,
         //"interval": 1
     }
 }
