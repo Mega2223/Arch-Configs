@@ -6,3 +6,8 @@ cp ~/.config/neofetch/config.conf ./mega2223/config/neofetch/config.conf
 cp ~/.config/nvim/* ./mega2223/config/nvim/
 cp -R ~/.config/nvim/lua ./mega2223/config/nvim/
 cp -R ~/.config/waybar ./mega2223/config/
+
+git add .
+git commit -m "Update $(date '+%A %W %Y %X')"
+git pull
+git push
