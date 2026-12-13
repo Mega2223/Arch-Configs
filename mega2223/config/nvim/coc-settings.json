@@ -28,6 +28,10 @@
             "filetypes": [
                 "r"
             ]
+        },
+        "sql": {
+            "enable": false,
+            "filetypes": ["sql"]
         }
     }
 }
